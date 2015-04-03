@@ -1,8 +1,10 @@
 # Introduction
 
-The Apache Hadoop project provides an open-source framework for reliable, scalable, distributed computing. As such, it can be deployed and used in the [Grid 5000 platform](https://www.grid5000.fr/mediawiki/index.php/Grid5000:Home). However, its configuration and management may be sometimes difficult, specially under the dynamic nature of clusters within Grid 5000 reservations. In turn, Execo offers a Python API to manage processes execution. It is well suited for quick and easy creation of reproducible experiments on distributed hosts.
+The Apache Hadoop project provides an open-source framework for reliable, scalable, distributed computing. As such, it can be deployed and used in the [Grid 5000 platform](https://www.grid5000.fr/mediawiki/index.php/Grid5000:Home). However, its configuration and management may be sometimes difficult, especially under the dynamic nature of clusters within Grid 5000 reservations. In turn, Execo offers a Python API to manage processes execution. It is well suited for quick and easy creation of reproducible experiments on distributed hosts.
 
 The project presented here is called ```hadoop_g5k``` and provides a layer built on top of Execo that allows to manage Hadoop clusters and prepare reproducible experiments in Hadoop. It offers a set of scripts to be used in command-line interfaces and a Python interface.
+
+It also provides the classes and script to manage Apache Spark clusters and link them to the corresponding Hadoop clusters.
 
 # Installation 
 As ```hadoop_g5k``` is based on [Execo](http://execo.gforge.inria.fr/doc/latest-stable/), we need to install it with easy_install.
@@ -31,8 +33,12 @@ Depending on your Python configuration, the scripts will be installed in a diffe
 
 # Hadoop Cluster Management
 
-Hadoop_g5k provides a main Python class, called ```HadoopCluster```, which exposes several useful methods to manage a Hadoop cluster deployed on top of Grid5000. Alternativelly, a command-line script can be used to manage the cluster from the terminal.
+Hadoop_g5k provides a main Python class, called ```HadoopCluster```, which exposes several useful methods to manage a Hadoop cluster deployed on top of Grid5000. Alternatively, a command-line script can be used to manage the cluster from the terminal. More information about this can be found in the wiki page of [hg5k](../hg5k).
 
 Support for newer versions of Hadoop (>= 2.0) is also provided with the class ```HadoopV2Cluster```.
 
-The documentation of the methods of ```HadoopCluster``` and ```HadoopV2Cluster```  and all the related classes can be found in [Docs](http://hadoop-g5k.readthedocs.org/en/latest/hadoop_g5k.html Read the).
+The documentation of the methods of ```HadoopCluster``` and ```HadoopV2Cluster```  and all the related classes can be found in [Read the Docs](http://hadoop-g5k.readthedocs.org/en/latest/hadoop_g5k.html).
+
+# Spark Cluster Management
+
+Hadoop_g5k also provides support for Apache Spark both through a Python class, ```SparkCluster```, and a command-line script called ```spark_g5k```. More information about the script can be found in [spark_g5k](../spark_g5k) wiki page.
