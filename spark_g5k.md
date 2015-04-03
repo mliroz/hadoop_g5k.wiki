@@ -18,7 +18,7 @@ As we are going to use Spark on top of Hadoop, we first deploy a Hadoop cluster.
 
 ```bash
 hg5k --create $OAR_NODEFILE --version 2
-hg5k --bootstrap $HOME/public/sw/hadoop/hadoop-2.4.0.tar.gz
+hg5k --bootstrap /home/mliroz/public/sw/hadoop/hadoop-2.4.0.tar.gz
 hg5k --initialize --start
 ```
 
