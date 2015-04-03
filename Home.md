@@ -33,7 +33,7 @@ Depending on your Python configuration, the scripts will be installed in a diffe
 
 # Hadoop Cluster Management
 
-Hadoop_g5k provides a main Python class, called ```HadoopCluster```, which exposes several useful methods to manage a Hadoop cluster deployed on top of Grid5000. Alternatively, a command-line script can be used to manage the cluster from the terminal. More information about this can be found in the wiki page of [hg5k](../hg5k).
+Hadoop_g5k provides a main Python class, called ```HadoopCluster```, which exposes several useful methods to manage a Hadoop cluster deployed on top of Grid5000. Alternatively, a command-line script can be used to manage the cluster from the terminal. More information about this can be found in the wiki page of [hg5k](hg5k).
 
 Support for newer versions of Hadoop (>= 2.0) is also provided with the class ```HadoopV2Cluster```.
 
@@ -41,4 +41,4 @@ The documentation of the methods of ```HadoopCluster``` and ```HadoopV2Cluster``
 
 # Spark Cluster Management
 
-Hadoop_g5k also provides support for Apache Spark both through a Python class, ```SparkCluster```, and a command-line script called ```spark_g5k```. More information about the script can be found in [spark_g5k](../spark_g5k) wiki page.
+Hadoop_g5k also provides support for Apache Spark both through a Python class, ```SparkCluster```, and a command-line script called ```spark_g5k```. More information about the script can be found in [spark_g5k](spark_g5k) wiki page.
