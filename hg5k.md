@@ -6,15 +6,15 @@
 hg5k -h
 ```
 
-In the following we show an example of a basic usage workflow of <code class="command">hg5k</code> to execute the <code>mrbench</code> job in a cluster of 4 nodes. More details are given in the following section.
+In the following we show an example of a basic usage workflow of ```hg5k``` to execute the ```mrbench``` job in a cluster of 4 nodes. More details are given in the following section.
 
-First, we need to reserve a set of nodes with the <code class="command">oarsub</code> command.
+First, we need to reserve a set of nodes with the ```oarsub``` command.
 
 ```bash
 oarsub -I -t allow_classic_ssh -l nodes=4,walltime=2
 ```
 
-Now, we are ready to create and use a Hadoop cluster. In the most simple way, a Hadoop cluster is created by just providing the set of machines that it will comprise. We can use the environement variable provided by oarsub.
+Now, we are ready to create and use a Hadoop cluster. In the most simple way, a Hadoop cluster is created by just providing the set of machines that it will comprise. We can use the environment variable provided by oarsub.
 
 ```bash
 hg5k --create $OAR_FILE_NODES
@@ -32,7 +32,7 @@ Once we have installed Hadoop, we just need to initialize it (which will configu
 hg5k --initialize --start
 ```
 
-Now we are ready to execute jobs. We are going to execute the <code>mrbench</code> job, which is included in the specified jar file.
+Now we are ready to execute jobs. We are going to execute the ```mrbench``` job, which is included in the specified jar file.
 
 ```bash
 hg5k --jarjob /home/mliroz/public/hadoop-test-1.2.1.jar mrbench
@@ -66,9 +66,9 @@ In the basic usage, just the set of nodes composing the cluster is passed to the
  local_base_conf_dir = ./conf
  ```
 
-Note: ```/tmp``` is used by default because it is accessible by every user and it is usually stored in the biggest partition. In any case, the usage of NFS directories should be avodied as the different nodes of the cluster may overwrite the same files.
+Note: ```/tmp``` is used by default because it is accessible by every user and it is usually stored in the biggest partition. In any case, the usage of NFS directories should be avoided as the different nodes of the cluster may overwrite the same files.
 
-* ```--version hadoop_version```: It specifies the version of Hadoop to be used. Depending on the major number of the version a different Python class adapted to the corresponding distribution is used. By default it uses the class complient with the old versions of Hadoop (0.* and 1.*).
+* ```--version hadoop_version```: It specifies the version of Hadoop to be used. Depending on the major number of the version a different Python class adapted to the corresponding distribution is used. By default it uses the class compliant with the old versions of Hadoop (0.* and 1.*).
 
 ## Cluster State
 
@@ -87,7 +87,7 @@ Detailed state information can be obtained by passing an additional parameter to
 
 ## Bootstrap
 
-```hg5k``` can be passed a hadoop binary distribution to be installed in all nodes in the directories specified in the properties file. Alternatively, it is also possible to use a previosly created environment where a specific version of Hadoop is installed. In that case, the user should modify the properties file so that the installation directories point to the correct locations.
+```hg5k``` can be passed a hadoop binary distribution to be installed in all nodes in the directories specified in the properties file. Alternatively, it is also possible to use a previously created environment where a specific version of Hadoop is installed. In that case, the user should modify the properties file so that the installation directories point to the correct locations.
 
 ## Initialization and Start
 
