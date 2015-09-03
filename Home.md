@@ -1,8 +1,8 @@
 # Introduction
 
-The Apache Hadoop project provides an open-source framework for reliable, scalable, distributed computing. As such, it can be deployed and used in the [Grid 5000 platform](https://www.grid5000.fr/mediawiki/index.php/Grid5000:Home). However, its configuration and management may be sometimes difficult, especially under the dynamic nature of clusters within Grid 5000 reservations. In turn, Execo offers a Python API to manage processes execution. It is well suited for quick and easy creation of reproducible experiments on distributed hosts.
+The Apache Hadoop project provides an open-source framework for reliable, scalable, distributed computing. As such, it can be deployed and used on the [Grid 5000 platform](https://www.grid5000.fr/mediawiki/index.php/Grid5000:Home). Nevertheless, its configuration and management may be sometimes difficult, especially due to the dynamic nature of clusters within Grid 5000 reservations. In turn, Execo offers a Python API to manage processes execution. It is well suited for quick and easy creation of reproducible experiments on distributed hosts.
 
-The project presented here is called ```hadoop_g5k``` and provides a layer built on top of Execo that allows to manage Hadoop clusters and prepare reproducible experiments in Hadoop. It offers a set of scripts to be used in command-line interfaces and a Python interface.
+The project presented here is called ```hadoop_g5k``` and provides a layer built on top of Execo that allows to manage Hadoop clusters and prepare reproducible experiments using Hadoop on the Grid'5000 platform. It offers a set of scripts to be used at the command-line interfaces and also at the Python interface.
 
 It also provides the classes and script to manage Apache Spark clusters and link them to the corresponding Hadoop clusters.
 
