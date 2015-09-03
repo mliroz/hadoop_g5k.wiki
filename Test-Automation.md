@@ -39,8 +39,10 @@ This is the ```test_conf.ini``` file that will be used as example:
 # Test execution
 
 The main workflow comprises of two main loops: 
-1. An external loop that traverses the different dataset parameters combinations, cleans the cluster and deploy the corresponding dataset; and 
-2. An inner loop that traverses the experiment paramaters combinations and executes a Hadoop MapReduce job for each of them.
+
+1. An _**external loop**_: that traverses the different dataset parameters combinations, cleans the cluster and deploy the corresponding dataset; and 
+
+2. An _**inner loop**_ that traverses the experiment paramaters combinations and executes a Hadoop MapReduce job for each of them.
 
 In order to let ```hadoop_engine``` know which parameters correspond to the datasets and which ones to the experiments, the parameters have been divided into two sections: ```[ds_parameters]``` for the formers and ```[xp_parameters]``` for the latters.
 
