@@ -1,6 +1,6 @@
 # Overview
 
-Test automatization in hadoop_g5k can be done by using Execo's ```Engine``` class. A generic ```HadoopEngine``` is provided with hadoop_g5k. This class can directly executed from the command line or extended to be personalized. Documentation about the class methods and related classes can be found in [Read the Docs](http://hadoop-g5k.readthedocs.org/en/latest/engine.html Read the Docs).
+Test automation in hadoop_g5k can be done by using Execo's ```Engine``` class. A generic ```HadoopEngine``` is provided with hadoop_g5k. This class can directly executed from the command line or extended to be personalized. Documentation about the class methods and related classes can be found in [Read the Docs](http://hadoop-g5k.readthedocs.org/en/latest/engine.html Read the Docs).
 
 In order to use it the following command should be executed:
 
@@ -38,7 +38,9 @@ This is the ```test_conf.ini``` file that will be used as example:
 
 # Test execution
 
-The main workflow comprises two main loops: an external loop that traverses the different dataset parameters combinations and cleans the cluster and deploy the corresponding dataset; and an inner loop that traverses the experiment paramaters combinations and executes a Hadoop MapReduce job for each of them.
+The main workflow comprises of two main loops: 
+# An external loop that traverses the different dataset parameters combinations, cleans the cluster and deploy the corresponding dataset; and 
+# An inner loop that traverses the experiment paramaters combinations and executes a Hadoop MapReduce job for each of them.
 
 In order to let ```hadoop_engine``` know which parameters correspond to the datasets and which ones to the experiments, the parameters have been divided into two sections: ```[ds_parameters]``` for the formers and ```[xp_parameters]``` for the latters.
 
